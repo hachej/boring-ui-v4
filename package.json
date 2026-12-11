@@ -73,7 +73,7 @@
     "@earendil-works/pi-ai": "1.0.1",
     "@earendil-works/pi-codemode": "1.0.1",
     "@earendil-works/pi-durable": "1.0.1",
-    "@earendil-works/pi-mcp": "1.0.4",
+    "@earendil-works/pi-mcp": "1.9.1",
     "@json-render/core": "0.21.0",
     "@json-render/react": "0.21.0",
     "@modelcontextprotocol/sdk": "1.32.0",
